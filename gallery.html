@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GALLERY | GRACIOUS' KITCHEN</title>
+  <link rel="icon" type="image/jpeg" href="pics/favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a class="brand-link" href="index.html">
+        <img src="pics/Chef.jpeg" alt="Chef Gracious logo" class="brand-logo">
+        <span class="brand-title">Gracious' Kitchen</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a class="active" href="gallery.html">Gallery</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contacts.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <p class="hero-kicker">GRACIOUS' KITCHEN</p>
+      <h1 class="hero-title">Food & Bakery Gallery</h1>
+      <p class="hero-subtitle">A closer look at our freshly prepared Ugandan meals, baked treats, and warm drinks.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-pad">
+      <div class="text-center" style="margin-bottom: 2rem;">
+        <h2>Featured Food & Bakery Photos</h2>
+        <p class="text-muted">Select any photo to view it in full size.</p>
+      </div>
+
+      <div class="flex-grid">
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/40.jpg', 'Warm African Tea (Tangawizi) — Brewed with fresh Ugandan ginger')">
+          <img src="pics/40.jpg" alt="Warm African Tea brewed with fresh ginger">
+          <div class="gallery-caption">Warm African Tea (Tangawizi)</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/69.jpg', 'Celebration Cake Slices — Freshly frosted Black Forest & Sponge')">
+          <img src="pics/69.jpg" alt="Freshly frosted Black Forest cake slices">
+          <div class="gallery-caption">Celebration Cake Slices</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/82.jpg', 'Ugandan Special Rolex — Rolled fresh on our hot grill')">
+          <img src="pics/82.jpg" alt="Ugandan Special Rolex wrap">
+          <div class="gallery-caption">Ugandan Special Rolex</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/10.jpg', 'Millet Dough (Kalo) Combo — Served with smoked beef and gnut sauce')">
+          <img src="pics/10.jpg" alt="Millet Dough Kalo traditional platter">
+          <div class="gallery-caption">Millet Dough (Kalo) Combo</div>
+        </div>
+      </div>
+
+      <h3 style="margin: 1.5rem 0 1rem;">Breakfast Gallery</h3>
+      <div class="flex-grid">
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/32.jpg', 'Creamy Milk Tea (Chai ya Maziwa)')">
+          <img src="pics/32.jpg" alt="Creamy milk tea">
+          <div class="gallery-caption">Creamy Milk Tea</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/35.jpg', 'Ugandan Flavored Coffee')">
+          <img src="pics/35.jpg" alt="Ugandan flavored coffee">
+          <div class="gallery-caption">Ugandan Flavored Coffee</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/MMM.jpeg', 'African Banana Pancakes (Kabalagala)')">
+          <img src="pics/MMM.jpeg" alt="African banana pancakes">
+          <div class="gallery-caption">Marble cake & cupcakes</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/54.jpg', 'Matooke and Beef Katogo')">
+          <img src="pics/54.jpg" alt="Matooke and beef katogo">
+          <div class="gallery-caption">Matooke & Beef Katogo</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/57.jpg', 'Fried Cassava and Eggs')">
+          <img src="pics/57.jpg" alt="Fried cassava and eggs">
+          <div class="gallery-caption">Fried Cassava & Eggs</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/63.jpg', 'Plain Omelette and Buttered Toast')">
+          <img src="pics/63.jpg" alt="Plain omelette and buttered toast">
+          <div class="gallery-caption">Omelette & Buttered Toast</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/65.jpg', 'Nutritious Porridge with Peanut Butter')">
+          <img src="pics/65.jpg" alt="Porridge with peanut butter">
+          <div class="gallery-caption">Porridge with Peanut Butter</div>
+        </div>
+      </div>
+
+      <h3 style="margin: 1.5rem 0 1rem;">Pastries & Cakes Gallery</h3>
+      <div class="flex-grid">
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/72.jpg', 'Vanilla and Chocolate Chip Muffins')">
+          <img src="pics/72.jpg" alt="Vanilla and chocolate chip muffins">
+          <div class="gallery-caption">Vanilla & Choc-Chip Muffins</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/74.jpg', 'Chocolate Doughnuts')">
+          <img src="pics/74.jpg" alt="Chocolate doughnuts">
+          <div class="gallery-caption">Chocolate Doughnuts</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/77.jpg', 'Artisan Cupcakes (Twin Pack)')">
+          <img src="pics/77.jpg" alt="Artisan cupcakes">
+          <div class="gallery-caption">Artisan Cupcakes</div>
+        </div>
+      </div>
+
+      <h3 style="margin: 1.5rem 0 1rem;">Fast Foods & Street Bites Gallery</h3>
+      <div class="flex-grid">
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/12.jpg', 'Grilled Meat Skewers with Cassava and Fresh Salad')">
+          <img src="pics/12.jpg" alt="Grilled meat skewers served with cassava, fresh salad, and tomato salsa">
+          <div class="gallery-caption">Grilled Meat Skewers with Cassava</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/Meat-pie.webp', 'Freshly Baked Meat Pie — Golden pastry filled with seasoned meat and vegetables')">
+          <img src="pics/Meat-pie.webp" alt="Freshly baked meat pie with seasoned meat filling">
+          <div class="gallery-caption">Freshly Baked Meat Pie</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/28.jpg', 'Layered Street Chapatti')">
+          <img src="pics/28.jpg" alt="Layered street chapatti">
+          <div class="gallery-caption">Layered Street Chapatti</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/25.jpg', 'Crispy Beef or Vegetable Samosa Pair')">
+          <img src="pics/25.jpg" alt="Crispy samosa pair">
+          <div class="gallery-caption">Crispy Samosa Pair</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/22.jpg', 'Ugandan Halfcakes (3 Pcs)')">
+          <img src="pics/22.jpg" alt="Ugandan halfcakes">
+          <div class="gallery-caption">Ugandan Halfcakes</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/21.jpg', 'Swahili Mandazi (3 Pcs)')">
+          <img src="pics/21.jpg" alt="Swahili mandazi">
+          <div class="gallery-caption">Swahili Mandazi</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/18.jpg', 'Crunchy Daddies Snack')">
+          <img src="pics/18.jpg" alt="Crunchy daddies snack">
+          <div class="gallery-caption">Crunchy Daddies</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/XXX.jpeg', 'Local Style Street Pizza (Kikomando Style)')">
+          <img src="pics/XXX.jpeg" alt="Local style street pizza">
+          <div class="gallery-caption">Local Style Street Pizza</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/13.jpg', 'Masala Fries / Chips')">
+          <img src="pics/13.jpg" alt="Masala fries">
+          <div class="gallery-caption">Masala Fries</div>
+        </div>
+      </div>
+
+      <h3 style="margin: 1.5rem 0 1rem;">Traditional Heritage Meals Gallery</h3>
+      <div class="flex-grid">
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/2.jpg', 'Matooke Combo with Beef Stew and Groundnut Paste')">
+          <img src="pics/2.jpg" alt="Matooke combo">
+          <div class="gallery-caption">Matooke Combo</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/6.jpg', 'Rice and Beans Combo')">
+          <img src="pics/6.jpg" alt="Rice and beans combo">
+          <div class="gallery-caption">Rice & Beans Combo</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/9.jpg', 'Posho and Luwombo Special')">
+          <img src="pics/9.jpg" alt="Posho and luwombo">
+          <div class="gallery-caption">Posho & Luwombo</div>
+        </div>
+      </div>
+
+      <h3 style="margin: 1.5rem 0 1rem;">More Food & Bakery Photos</h3>
+      <div class="flex-grid">
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/000.jpg', 'Roast Chicken')">
+          <img src="pics/000.jpg" alt="Roast Chicken" loading="lazy">
+          <div class="gallery-caption">Roast Chicken</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/11.jpg', 'Traditional Meal with Millet Bread')">
+          <img src="pics/11.jpg" alt="Traditional Meal with Millet Bread" loading="lazy">
+          <div class="gallery-caption">Traditional Meal with Millet Bread</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/111.jpg', 'Spiced Rice and Chicken')">
+          <img src="pics/111.jpg" alt="Spiced Rice and Chicken" loading="lazy">
+          <div class="gallery-caption">Spiced Rice and Chicken</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/14.jpg', 'Seasoned Potato Fries')">
+          <img src="pics/14.jpg" alt="Seasoned Potato Fries" loading="lazy">
+          <div class="gallery-caption">Seasoned Potato Fries</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/15.jpg', 'Spiced Cassava Fries')">
+          <img src="pics/15.jpg" alt="Spiced Cassava Fries" loading="lazy">
+          <div class="gallery-caption">Spiced Cassava Fries</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/16.jpg', 'Freshly Baked Pizza')">
+          <img src="pics/16.jpg" alt="Freshly Baked Pizza" loading="lazy">
+          <div class="gallery-caption">Freshly Baked Pizza</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/17.jpg', 'Seasoned Potato Chips')">
+          <img src="pics/17.jpg" alt="Seasoned Potato Chips" loading="lazy">
+          <div class="gallery-caption">Seasoned Potato Chips</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/19.jpg', 'Crunchy Daddies Snack')">
+          <img src="pics/19.jpg" alt="Crunchy Daddies Snack" loading="lazy">
+          <div class="gallery-caption">Crunchy Daddies Snack</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/222.jpeg', 'Freshly Baked Muffins')">
+          <img src="pics/222.jpeg" alt="Freshly Baked Muffins" loading="lazy">
+          <div class="gallery-caption">Freshly Baked Muffins</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/23.jpg', 'Crispy Samosas')">
+          <img src="pics/23.jpg" alt="Crispy Samosas" loading="lazy">
+          <div class="gallery-caption">Crispy Samosas</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/26.jpg', 'Samosa Platter')">
+          <img src="pics/26.jpg" alt="Samosa Platter" loading="lazy">
+          <div class="gallery-caption">Samosa Platter</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/27.jpg', 'Samosas with Dipping Sauce')">
+          <img src="pics/27.jpg" alt="Samosas with Dipping Sauce" loading="lazy">
+          <div class="gallery-caption">Samosas with Dipping Sauce</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/29.jpg', 'Layered Chapati')">
+          <img src="pics/29.jpg" alt="Layered Chapati" loading="lazy">
+          <div class="gallery-caption">Layered Chapati</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/3.jpg', 'Chicken Luwombo')">
+          <img src="pics/3.jpg" alt="Chicken Luwombo" loading="lazy">
+          <div class="gallery-caption">Chicken Luwombo</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/30.jpg', 'Warm Milk Tea')">
+          <img src="pics/30.jpg" alt="Warm Milk Tea" loading="lazy">
+          <div class="gallery-caption">Warm Milk Tea</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/31.jpg', 'Bakery Display')">
+          <img src="pics/31.jpg" alt="Bakery Display" loading="lazy">
+          <div class="gallery-caption">Bakery Display</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/34.jpg', 'Cup of Black Tea')">
+          <img src="pics/34.jpg" alt="Cup of Black Tea" loading="lazy">
+          <div class="gallery-caption">Cup of Black Tea</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/36.jpg', 'Ginger Tea')">
+          <img src="pics/36.jpg" alt="Ginger Tea" loading="lazy">
+          <div class="gallery-caption">Ginger Tea</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/37.jpg', 'Tea Break')">
+          <img src="pics/37.jpg" alt="Tea Break" loading="lazy">
+          <div class="gallery-caption">Tea Break</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/38.jpg', 'Loose Leaf Tea')">
+          <img src="pics/38.jpg" alt="Loose Leaf Tea" loading="lazy">
+          <div class="gallery-caption">Loose Leaf Tea</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/39.jpg', 'Tea and Coffee')">
+          <img src="pics/39.jpg" alt="Tea and Coffee" loading="lazy">
+          <div class="gallery-caption">Tea and Coffee</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/4.jpg', 'African Coffee')">
+          <img src="pics/4.jpg" alt="African Coffee" loading="lazy">
+          <div class="gallery-caption">African Coffee</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/41.jpg', 'Milk Tea')">
+          <img src="pics/41.jpg" alt="Milk Tea" loading="lazy">
+          <div class="gallery-caption">Milk Tea</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/42.jpg', 'Freshly Brewed Coffee')">
+          <img src="pics/42.jpg" alt="Freshly Brewed Coffee" loading="lazy">
+          <div class="gallery-caption">Freshly Brewed Coffee</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/43.jpg', 'Banana Pancakes')">
+          <img src="pics/43.jpg" alt="Banana Pancakes" loading="lazy">
+          <div class="gallery-caption">Banana Pancakes</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/44.jpg', 'Pancakes with Tea')">
+          <img src="pics/44.jpg" alt="Pancakes with Tea" loading="lazy">
+          <div class="gallery-caption">Pancakes with Tea</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/444.jpeg', 'Sandwich and Doughnuts')">
+          <img src="pics/444.jpeg" alt="Sandwich and Doughnuts" loading="lazy">
+          <div class="gallery-caption">Sandwich and Doughnuts</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/45.jpg', 'Catering Buffet')">
+          <img src="pics/45.jpg" alt="Catering Buffet" loading="lazy">
+          <div class="gallery-caption">Catering Buffet</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/47.jpg', 'Chapati Stack')">
+          <img src="pics/47.jpg" alt="Chapati Stack" loading="lazy">
+          <div class="gallery-caption">Chapati Stack</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/48.jpg', 'Breakfast Pancakes')">
+          <img src="pics/48.jpg" alt="Breakfast Pancakes" loading="lazy">
+          <div class="gallery-caption">Breakfast Pancakes</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/5.jpg', 'Rice and Beans with Beef')">
+          <img src="pics/5.jpg" alt="Rice and Beans with Beef" loading="lazy">
+          <div class="gallery-caption">Rice and Beans with Beef</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/50.jpg', 'Rolled Chapati')">
+          <img src="pics/50.jpg" alt="Rolled Chapati" loading="lazy">
+          <div class="gallery-caption">Rolled Chapati</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/51.jpg', 'Freshly Baked Buns')">
+          <img src="pics/51.jpg" alt="Freshly Baked Buns" loading="lazy">
+          <div class="gallery-caption">Freshly Baked Buns</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/52.jpg', 'Meat-Filled Chapati')">
+          <img src="pics/52.jpg" alt="Meat-Filled Chapati" loading="lazy">
+          <div class="gallery-caption">Meat-Filled Chapati</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/53.jpg', 'Assorted Snack Platter')">
+          <img src="pics/53.jpg" alt="Assorted Snack Platter" loading="lazy">
+          <div class="gallery-caption">Assorted Snack Platter</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/555.jpeg', 'Fresh Pancakes')">
+          <img src="pics/555.jpeg" alt="Fresh Pancakes" loading="lazy">
+          <div class="gallery-caption">Fresh Pancakes</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/555.jpg', 'Chicken Curry with Rice')">
+          <img src="pics/555.jpg" alt="Chicken Curry with Rice" loading="lazy">
+          <div class="gallery-caption">Chicken Curry with Rice</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/59.jpg', 'Cassava with Scrambled Eggs')">
+          <img src="pics/59.jpg" alt="Cassava with Scrambled Eggs" loading="lazy">
+          <div class="gallery-caption">Cassava with Scrambled Eggs</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/60.jpg', 'Cake Decorating')">
+          <img src="pics/60.jpg" alt="Cake Decorating" loading="lazy">
+          <div class="gallery-caption">Cake Decorating</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/61.jpg', 'Omelette and Toast')">
+          <img src="pics/61.jpg" alt="Omelette and Toast" loading="lazy">
+          <div class="gallery-caption">Omelette and Toast</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/62.jpg', 'Omelette with Bread')">
+          <img src="pics/62.jpg" alt="Omelette with Bread" loading="lazy">
+          <div class="gallery-caption">Omelette with Bread</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/64.jpg', 'Eggs and Toast')">
+          <img src="pics/64.jpg" alt="Eggs and Toast" loading="lazy">
+          <div class="gallery-caption">Eggs and Toast</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/666.jpg', 'Pilau Rice')">
+          <img src="pics/666.jpg" alt="Pilau Rice" loading="lazy">
+          <div class="gallery-caption">Pilau Rice</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/67.jpg', 'Tea and Toast')">
+          <img src="pics/67.jpg" alt="Tea and Toast" loading="lazy">
+          <div class="gallery-caption">Tea and Toast</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/7.jpg', 'Rice and Beans')">
+          <img src="pics/7.jpg" alt="Rice and Beans" loading="lazy">
+          <div class="gallery-caption">Rice and Beans</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/70.jpg', 'Breakfast Platter')">
+          <img src="pics/70.jpg" alt="Breakfast Platter" loading="lazy">
+          <div class="gallery-caption">Breakfast Platter</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/71.jpg', 'Chocolate Cake Slice')">
+          <img src="pics/71.jpg" alt="Chocolate Cake Slice" loading="lazy">
+          <div class="gallery-caption">Chocolate Cake Slice</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/73.jpg', 'Chocolate Doughnuts')">
+          <img src="pics/73.jpg" alt="Chocolate Doughnuts" loading="lazy">
+          <div class="gallery-caption">Chocolate Doughnuts</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/75.jpg', 'Assorted Cupcakes')">
+          <img src="pics/75.jpg" alt="Assorted Cupcakes" loading="lazy">
+          <div class="gallery-caption">Assorted Cupcakes</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/76.jpg', 'Frosted Cupcakes')">
+          <img src="pics/76.jpg" alt="Frosted Cupcakes" loading="lazy">
+          <div class="gallery-caption">Frosted Cupcakes</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/777.jpg', 'Chicken Curry with Rice')">
+          <img src="pics/777.jpg" alt="Chicken Curry with Rice" loading="lazy">
+          <div class="gallery-caption">Chicken Curry with Rice</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/78.jpg', 'Celebration Cupcakes')">
+          <img src="pics/78.jpg" alt="Celebration Cupcakes" loading="lazy">
+          <div class="gallery-caption">Celebration Cupcakes</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/79.jpg', 'Breakfast Snack Platter')">
+          <img src="pics/79.jpg" alt="Breakfast Snack Platter" loading="lazy">
+          <div class="gallery-caption">Breakfast Snack Platter</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/8.jpg', 'Whole Grilled Fish')">
+          <img src="pics/8.jpg" alt="Whole Grilled Fish" loading="lazy">
+          <div class="gallery-caption">Whole Grilled Fish</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/80.jpg', 'Street Rolex')">
+          <img src="pics/80.jpg" alt="Street Rolex" loading="lazy">
+          <div class="gallery-caption">Street Rolex</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/81.jpg', 'Chapati Rolls')">
+          <img src="pics/81.jpg" alt="Chapati Rolls" loading="lazy">
+          <div class="gallery-caption">Chapati Rolls</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/888.jpg', 'Grilled Meat and Chips')">
+          <img src="pics/888.jpg" alt="Grilled Meat and Chips" loading="lazy">
+          <div class="gallery-caption">Grilled Meat and Chips</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/AAA.jpeg', 'Pizza')">
+          <img src="pics/AAA.jpeg" alt="Pizza" loading="lazy">
+          <div class="gallery-caption">Pizza</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/BBB.jpeg', 'Chocolate Cake')">
+          <img src="pics/BBB.jpeg" alt="Chocolate Cake" loading="lazy">
+          <div class="gallery-caption">Chocolate Cake</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c1.jpg', 'Christmas Celebration Cake')">
+          <img src="pics/c1.jpg" alt="Christmas Celebration Cake" loading="lazy">
+          <div class="gallery-caption">Christmas Celebration Cake</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c10.jpg', 'Kitchen Team Portrait')">
+          <img src="pics/c10.jpg" alt="Kitchen Team Portrait" loading="lazy">
+          <div class="gallery-caption">Kitchen Team Portrait</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c11.jpg', 'Chocolate Celebration Cake')">
+          <img src="pics/c11.jpg" alt="Chocolate Celebration Cake" loading="lazy">
+          <div class="gallery-caption">Chocolate Celebration Cake</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c12.jpg', 'Chocolate Cake')">
+          <img src="pics/c12.jpg" alt="Chocolate Cake" loading="lazy">
+          <div class="gallery-caption">Chocolate Cake</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c13.jpg', 'Freshly Baked Buns')">
+          <img src="pics/c13.jpg" alt="Freshly Baked Buns" loading="lazy">
+          <div class="gallery-caption">Freshly Baked Buns</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c14.jpg', 'Traditional Ugandan Meal')">
+          <img src="pics/c14.jpg" alt="Traditional Ugandan Meal" loading="lazy">
+          <div class="gallery-caption">Traditional Ugandan Meal</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c15.jpg', 'Marble Cake')">
+          <img src="pics/c15.jpg" alt="Marble Cake" loading="lazy">
+          <div class="gallery-caption">Marble Cake</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c16.jpg', 'Layered Celebration Cake')">
+          <img src="pics/c16.jpg" alt="Layered Celebration Cake" loading="lazy">
+          <div class="gallery-caption">Layered Celebration Cake</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c17.jpg', 'Grilled Meat Platter')">
+          <img src="pics/c17.jpg" alt="Grilled Meat Platter" loading="lazy">
+          <div class="gallery-caption">Grilled Meat Platter</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c18.jpg', 'Rice and Beef Stew')">
+          <img src="pics/c18.jpg" alt="Rice and Beef Stew" loading="lazy">
+          <div class="gallery-caption">Rice and Beef Stew</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c19.jpg', 'Catering Service')">
+          <img src="pics/c19.jpg" alt="Catering Service" loading="lazy">
+          <div class="gallery-caption">Catering Service</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c2.jpg', 'Meal Presentation')">
+          <img src="pics/c2.jpg" alt="Meal Presentation" loading="lazy">
+          <div class="gallery-caption">Meal Presentation</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c20.jpg', 'Grilled Meat and Chips')">
+          <img src="pics/c20.jpg" alt="Grilled Meat and Chips" loading="lazy">
+          <div class="gallery-caption">Grilled Meat and Chips</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c21.jpg', 'Meat and Cassava Platter')">
+          <img src="pics/c21.jpg" alt="Meat and Cassava Platter" loading="lazy">
+          <div class="gallery-caption">Meat and Cassava Platter</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c22.jpg', 'Fresh Doughnuts')">
+          <img src="pics/c22.jpg" alt="Fresh Doughnuts" loading="lazy">
+          <div class="gallery-caption">Fresh Doughnuts</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c23.jpg', 'Layered Milkshakes')">
+          <img src="pics/c23.jpg" alt="Layered Milkshakes" loading="lazy">
+          <div class="gallery-caption">Layered Milkshakes</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c3.jpg', 'Star Biscuits')">
+          <img src="pics/c3.jpg" alt="Star Biscuits" loading="lazy">
+          <div class="gallery-caption">Star Biscuits</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c4.jpg', 'Samosas')">
+          <img src="pics/c4.jpg" alt="Samosas" loading="lazy">
+          <div class="gallery-caption">Samosas</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c7.jpg', 'Celebration Cake')">
+          <img src="pics/c7.jpg" alt="Celebration Cake" loading="lazy">
+          <div class="gallery-caption">Celebration Cake</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/c9.jpg', 'Doughnuts and Muffins')">
+          <img src="pics/c9.jpg" alt="Doughnuts and Muffins" loading="lazy">
+          <div class="gallery-caption">Doughnuts and Muffins</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/CCC.jpeg', 'Vanilla Celebration Cake')">
+          <img src="pics/CCC.jpeg" alt="Vanilla Celebration Cake" loading="lazy">
+          <div class="gallery-caption">Vanilla Celebration Cake</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/DDD.jpg', 'Chicken Wrap')">
+          <img src="pics/DDD.jpg" alt="Chicken Wrap" loading="lazy">
+          <div class="gallery-caption">Chicken Wrap</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/FF.jpeg', 'Chips with Sauce')">
+          <img src="pics/FF.jpeg" alt="Chips with Sauce" loading="lazy">
+          <div class="gallery-caption">Chips with Sauce</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/FFF.jpeg', 'Freshly Fried Chips')">
+          <img src="pics/FFF.jpeg" alt="Freshly Fried Chips" loading="lazy">
+          <div class="gallery-caption">Freshly Fried Chips</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/HHH.jpeg', 'Heart Celebration Cake')">
+          <img src="pics/HHH.jpeg" alt="Heart Celebration Cake" loading="lazy">
+          <div class="gallery-caption">Heart Celebration Cake</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/PPP.jpeg', 'Birthday Cake')">
+          <img src="pics/PPP.jpeg" alt="Birthday Cake" loading="lazy">
+          <div class="gallery-caption">Birthday Cake</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/RICE.jpg', 'Catered Rice Buffet')">
+          <img src="pics/RICE.jpg" alt="Catered Rice Buffet" loading="lazy">
+          <div class="gallery-caption">Catered Rice Buffet</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/TTT.jpg', 'Chicken and Vegetable Wrap')">
+          <img src="pics/TTT.jpg" alt="Chicken and Vegetable Wrap" loading="lazy">
+          <div class="gallery-caption">Chicken and Vegetable Wrap</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/VVV.jpeg', 'Bakery Pastries')">
+          <img src="pics/VVV.jpeg" alt="Bakery Pastries" loading="lazy">
+          <div class="gallery-caption">Bakery Pastries</div>
+        </div>
+        <div class="gallery-figure col-4" onclick="openLightbox('pics/YYY.jpg', 'Chicken Curry with Rice')">
+          <img src="pics/YYY.jpg" alt="Chicken Curry with Rice" loading="lazy">
+          <div class="gallery-caption">Chicken Curry with Rice</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="custom-modal" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="lightboxCaption">Dish Preview</h3>
+        <button class="close-modal" onclick="closeLightbox()" aria-label="Close Preview">&times;</button>
+      </div>
+      <img id="lightboxImg" src="" alt="Enlarged food preview" style="border-radius: 8px; margin-bottom: 1rem;">
+      <div class="btn-group">
+        <a href="services.html#custom-order" class="btn btn-gold btn-sm">Request Custom Order</a>
+        <button type="button" class="btn btn-outline btn-sm" onclick="closeLightbox()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 GRACIOUS' KITCHEN Kampala & Nkozi, Uganda. All Rights Reserved.</p>
+      <p class="student-credit">Developed by KOMUGISA AIDAH GRACIOUS Reg No: 2026-B291-12460</p>
+    </div>
+  </footer>
+
+  <script src="script1.js"></script>
+</body>
+
+</html>

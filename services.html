@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SERVICES</title>
+  <link rel="icon" type="image/jpeg" href="pics/favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a class="brand-link" href="index.html">
+        <img src="pics/Chef.jpeg" alt="Chef Gracious logo" class="brand-logo">
+        <span class="brand-title">Gracious' Kitchen</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a class="active" href="services.html">Services</a></li>
+        <li><a href="contacts.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <p class="hero-kicker">CULINARY SERVICES</p>
+      <h1 class="hero-title">Catering, Custom Cakes & Classes</h1>
+      <p class="hero-subtitle">Tailored culinary services across Kampala and Nkozi with transparent instant price estimates.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div class="section-pad">
+      <div class="flex-grid">
+        <div class="card col-2">
+          <img src="pics/45.jpg" class="card-img" alt="Buffet spread for intimate event catering up to 25 guests">
+          <div class="card-body">
+            <span class="badge">Up to 25 Guests</span>
+            <h3 class="card-title">Events & Intimate Catering</h3>
+            <p class="card-text">
+              Buffet or individually boxed heritage meals for graduations, birthdays, and office meetings (UGX 22,000 per guest).
+            </p>
+            <a href="#custom-order" class="btn btn-brown btn-sm" style="align-self: flex-start;">Book Catering</a>
+          </div>
+        </div>
+
+        <div class="card col-2">
+          <img src="pics/31.jpg" class="card-img" alt="Custom decorated tiered birthday celebration cake">
+          <div class="card-body">
+            <span class="badge">Made to Order</span>
+            <h3 class="card-title">Custom Celebration Cakes</h3>
+            <p class="card-text">
+              Handcrafted birthday, graduation, and anniversary cakes in Chocolate, Black Forest, or Red Velvet (UGX 65,000 per kg).
+            </p>
+            <a href="#custom-order" class="btn btn-brown btn-sm" style="align-self: flex-start;">Design Your Cake</a>
+          </div>
+        </div>
+
+        <div class="card col-2">
+          <img src="pics/c10.jpg" class="card-img" alt="Personal chef preparing custom fresh meals">
+          <div class="card-body">
+            <span class="badge">Tailored Menus</span>
+            <h3 class="card-title">Private Dining & Personal Chef</h3>
+            <p class="card-text">
+              Fresh restaurant-quality meals cooked in your home or student residence tailored to your dietary preferences.
+            </p>
+            <a href="#custom-order" class="btn btn-brown btn-sm" style="align-self: flex-start;">Request a Chef</a>
+          </div>
+        </div>
+
+        <div class="card col-2">
+          <img src="pics/60.jpg" class="card-img" alt="Students practicing pastry baking in hands-on workshop">
+          <div class="card-body">
+            <span class="badge">Beginner Friendly</span>
+            <h3 class="card-title">Hands-On Bakery Classes</h3>
+            <p class="card-text">
+              Learn to bake muffins, cinnamon rolls, and cakes from scratch with all ingredients provided (UGX 50,000 per session).
+            </p>
+            <a href="#custom-order" class="btn btn-brown btn-sm" style="align-self: flex-start;">Join a Class</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div id="custom-order" class="section-pad">
+      <div class="surface-box">
+        <div class="text-center" style="margin-bottom: 1.5rem;">
+          <h2>Custom Order & Service Booking</h2>
+          <p class="text-muted">Select your service and quantity to preview an instant cost estimate before booking</p>
+        </div>
+
+        
+        <form action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="fullName" class="form-label">Full Name</label>
+              <input type="text" id="fullName" name="fullName" class="form-input" placeholder="e.g. Namukasa Sarah" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phoneNumber" class="form-label">Phone / WhatsApp Number</label>
+              <input type="tel" id="phoneNumber" name="phoneNumber" class="form-input" placeholder="e.g. 0770 000 000" required>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceType" class="form-label">Select Service</label>
+              <select id="serviceType" name="serviceType" class="form-select" onchange="calculateServiceQuote()" required>
+                <option value="">Choose a service...</option>
+                <option value="cake">Custom Celebration Cake (UGX 65,000/kg)</option>
+                <option value="catering">Intimate Event Catering (UGX 22,000/guest)</option>
+                <option value="chef">Private Dining / Personal Chef</option>
+                <option value="class">Hands-On Bakery Class (UGX 50,000/person)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="quantitySize" class="form-label">Cake Weight (kg) or Guest Count (Number)</label>
+              <input type="number" id="quantitySize" name="quantitySize" class="form-input" min="1" max="50" placeholder="e.g. 2 (for 2kg) or 15 (guests)" oninput="calculateServiceQuote()" required>
+            </div>
+
+            <div class="form-group">
+              <label for="serviceLocation" class="form-label">Delivery / Service Hub</label>
+              <select id="serviceLocation" name="serviceLocation" class="form-select" required>
+                <option value="kampala">Kampala</option>
+                <option value="nkozi">Nkozi Campus / Surrounding Area</option>
+                <option value="pickup">Self Pickup</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="eventDate" class="form-label">Preferred Date</label>
+              <input type="date" id="eventDate" name="eventDate" class="form-input" required>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="orderNotes" class="form-label">Flavors, Inscription & Special Instructions</label>
+              <textarea id="orderNotes" name="orderNotes" class="form-textarea" rows="4" placeholder="Tell us your cake flavor, birthday message, or menu choices..." required></textarea>
+            </div>
+          </div>
+
+          <div class="quote-banner">
+            <p id="instantQuoteDisplay">Select a service and enter cake weight (kg) or guest count to see an instant estimate.</p>
+          </div>
+
+          <div class="text-center" style="margin-top: 1.5rem;">
+            <button type="submit" class="btn btn-gold">Submit Booking Request</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 GRACIOUS' KITCHEN  Kampala & Nkozi, Uganda. All Rights Reserved.</p>
+      <p class="student-credit">Developed by KOMUGISA AIDAH GRACIOUS  Reg No: 2026-B291-12460</p>
+    </div>
+  </footer>
+
+  <script src="script1.js"></script>
+</body>
+
+</html>

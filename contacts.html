@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONTACT US</title>
+  <link rel="icon" type="image/jpeg" href="pics/favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a class="brand-link" href="index.html">
+        <img src="pics/Chef.jpeg" alt="Chef Gracious logo" class="brand-logo">
+        <span class="brand-title">Gracious' Kitchen</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a class="active" href="contacts.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <p class="hero-kicker">GET IN TOUCH</p>
+      <h1 class="hero-title">Contact & Reservations</h1>
+      <p class="hero-subtitle">Reach out for daily meal orders, delivery inquiries, custom cakes, or feedback in Kampala & Nkozi.</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    
+    <div class="section-pad">
+      <div class="flex-grid text-center">
+        <div class="card col-4">
+          <div class="card-body">
+            <span class="badge">Hubs</span>
+            <h3 class="card-title">Where to Find Us</h3>
+            <p class="card-text">Kampala & Nkozi Campus Service (Dine-In, Takeaway & Boda Delivery)</p>
+          </div>
+        </div>
+
+        <div class="card col-4">
+          <div class="card-body">
+            <span class="badge">Phone & WhatsApp</span>
+            <h3 class="card-title">+256 705547964</h3>
+            <p class="card-text">Call or WhatsApp directly for instant takeaway and daily specials.</p>
+            <a href="tel:+256705547964" class="btn btn-outline btn-sm" style="margin-top: auto;">Call Now</a>
+          </div>
+        </div>
+
+        <div class="card col-4">
+          <div class="card-body">
+            <span class="badge">Email</span>
+            <h3 class="card-title">info@graciouskitchen.com</h3>
+            <p class="card-text">Send event details, cake inspiration photos, or catering requests.</p>
+            <a href="mailto:info@graciouskitchen.com" class="btn btn-outline btn-sm" style="margin-top: auto;">Send Email</a>
+          </div>
+        </div>
+
+        <div class="card col-4">
+          <div class="card-body">
+            <span class="badge">Working Hours</span>
+            <h3 class="card-title">Mon – Sat</h3>
+            <p class="card-text">8:00 AM – 7:00 PM (Sunday orders by advance booking only)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div id="inquiry-form" class="section-pad">
+      <div class="surface-box">
+        <div class="text-center" style="margin-bottom: 1.5rem;">
+          <h2>Send Us a Direct Message</h2>
+          <p class="text-muted">Messages sent here go straight to Gracious' Kitchen inbox and receive a prompt reply.</p>
+        </div>
+
+        
+        <form action="https://formspree.io/f/xqpqorae" method="POST">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="custName" class="form-label">Your Full Name</label>
+              <input type="text" id="custName" name="name" class="form-input" placeholder="e.g. Gracious Aine" required>
+            </div>
+
+            <div class="form-group">
+              <label for="custPhone" class="form-label">Phone / WhatsApp Number</label>
+              <input type="tel" id="custPhone" name="phone" class="form-input" placeholder="e.g. 0770 000 000" required>
+            </div>
+
+            <div class="form-group">
+              <label for="custEmail" class="form-label">Email Address</label>
+              <input type="email" id="custEmail" name="email" class="form-input" placeholder="e.g. customer@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="inquiryTopic" class="form-label">Subject / Topic</label>
+              <select id="inquiryTopic" name="topic" class="form-select" required>
+                <option value="">Choose a topic...</option>
+                <option value="Delivery Inquiry">Menu & Delivery Inquiry</option>
+                <option value="Catering & Cakes">Catering & Custom Cakes</option>
+                <option value="Bakery Class">Hands-On Bakery Classes</option>
+                <option value="Customer Feedback">Feedback / Review</option>
+              </select>
+            </div>
+
+            <div class="form-group full-width">
+              <label for="custMsg" class="form-label">Your Message</label>
+              <textarea id="custMsg" name="message" class="form-textarea" rows="4" placeholder="Type your question, order details, or feedback..." required></textarea>
+            </div>
+          </div>
+
+          <div class="text-center" style="margin-top: 1.5rem;">
+            <button type="submit" class="btn btn-gold">Send Message</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 GRACIOUS' KITCHEN  Kampala & Nkozi, Uganda. All Rights Reserved.</p>
+      <p class="student-credit">Developed by KOMUGISA AIDAH GRACIOUS  Reg No: 2026-B291-12460</p>
+    </div>
+  </footer>
+
+  <script src="script1.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MENU</title>
+  <link rel="icon" type="image/jpeg" href="pics/favicon.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a class="brand-link" href="index.html">
+        <img src="pics/Chef.jpeg" alt="Chef Gracious logo" class="brand-logo">
+        <span class="brand-title">Gracious' Kitchen</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contacts.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <p class="hero-kicker">GRACIOUS' KITCHEN</p>
+      <h1 class="hero-title">Our Bakery & Food Menu</h1>
+      <p class="hero-subtitle">Your best order is one click away. Tap on "Order" and bite away into happiness</p>
+    </div>
+  </header>
+
+  
+  <div class="filter-bar">
+    <div class="container btn-group">
+      <button type="button" class="btn btn-outline btn-sm filter-btn active-filter" onclick="filterMenu('all', this)">All Items</button>
+      <button type="button" class="btn btn-outline btn-sm filter-btn" onclick="filterMenu('breakfast', this)">Breakfast</button>
+      <button type="button" class="btn btn-outline btn-sm filter-btn" onclick="filterMenu('pastries', this)">Pastries &amp; Cakes</button>
+      <button type="button" class="btn btn-outline btn-sm filter-btn" onclick="filterMenu('fastfood', this)">Street Bites</button>
+      <button type="button" class="btn btn-outline btn-sm filter-btn" onclick="filterMenu('meals', this)">Heritage Meals</button>
+    </div>
+   
+  </div>
+
+  <main class="container">
+
+    
+    <div id="breakfast" class="section-pad menu-section">
+      <h2 style="margin-bottom: 1.5rem;"> Breakfast & Warm Drinks</h2>
+      <div class="flex-grid">
+        <div class="card col-3">
+          <img src="pics/39.jpg" class="card-img" alt="Cup of spiced Ugandan Tangawizi black tea">
+          <div class="card-body">
+            <h3 class="card-title">Warm African Tea (Tangawizi)</h3>
+            <p class="card-text">Slow-brewed local black tea infused with fresh ginger root, cinnamon, and cloves.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 4,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Warm African Tea', 4000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/30.jpg" class="card-img" alt="Creamy Ugandan milk tea">
+          <div class="card-body">
+            <h3 class="card-title">Creamy Milk Tea (Chai ya Maziwa)</h3>
+            <p class="card-text">Farm-fresh cow milk simmered with black tea leaves for a rich, comforting drink.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 5,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Creamy Milk Tea', 5000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/41.jpg" class="card-img" alt="Ugandan highland Robusta coffee">
+          <div class="card-body">
+            <h3 class="card-title">Ugandan Flavored Coffee</h3>
+            <p class="card-text">Highland Robusta coffee with a hint of vanilla, honey, and nutmeg.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 6,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Ugandan Flavored Coffee', 6000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/43.jpg" class="card-img" alt="Golden fried Ugandan banana pancakes kabalagala">
+          <div class="card-body">
+            <h3 class="card-title">Banana Pancakes (Kabalagala)</h3>
+            <p class="card-text">Sweet ripe bananas blended with cassava flour into golden, chewy morning discs.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 4,500</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Banana Pancakes (Kabalagala)', 4500)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/46.jpg" class="card-img" alt="Bowl of Matooke and Beef Katogo breakfast">
+          <div class="card-body">
+            <h3 class="card-title">Matooke & Beef Katogo</h3>
+            <p class="card-text">Green bananas simmered in rich peanut and tomato gravy with tender beef pieces.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 9,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Matooke & Beef Katogo', 9000)">Order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 style="margin: 1.5rem 0 1rem;">Breakfast Food Alternatives</h3>
+      <div class="flex-grid">
+        <div class="card col-3">
+          <img src="pics/59.jpg" class="card-img" alt="Fried cassava served with eggs and kachumbari">
+          <div class="card-body">
+            <h3 class="card-title">Fried Cassava & Eggs</h3>
+            <p class="card-text">Pan-fried cassava served with two eggs and fresh kachumbari.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 7,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Fried Cassava & Eggs', 7000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/61.jpg" class="card-img" alt="Plain omelette with buttered toast">
+          <div class="card-body">
+            <h3 class="card-title">Plain Omelette & Buttered Toast</h3>
+            <p class="card-text">A fluffy two-egg omelette with onions and tomatoes, served with buttered toast.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 5,500</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Plain Omelette & Buttered Toast', 5500)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/67.jpg" class="card-img" alt="Creamy millet and corn porridge with peanut butter">
+          <div class="card-body">
+            <h3 class="card-title">Porridge with Peanut Butter</h3>
+            <p class="card-text">Warm millet and corn porridge blended with peanut butter and a touch of milk.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 5,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Porridge with Peanut Butter', 5000)">Order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div id="pastries" class="section-pad menu-section">
+      <h2 style="margin-bottom: 1.5rem;"> Pastries & Cake Slices</h2>
+      <div class="flex-grid">
+        <div class="card col-3">
+          <img src="pics/71.jpg" class="card-img" alt="Slice of Black Forest chocolate cherry cake">
+          <div class="card-body">
+            <h3 class="card-title">Black Forest & Sponge Slice</h3>
+            <p class="card-text">Moist layered chocolate or vanilla sponge cake topped with whipped cream frosting.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 6,500</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Black Forest Cake Slice', 6500)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/WWW.jpeg" class="card-img" alt="Freshly baked vanilla and chocolate chip muffins">
+          <div class="card-body">
+            <h3 class="card-title">Vanilla & Choc-Chip Muffins</h3>
+            <p class="card-text">Soft bakery muffin domes bursting with vanilla bean specks and melting chocolate chips.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 4,500</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Choc-Chip Muffins', 4500)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/76.jpg" class="card-img" alt="Two frosted strawberry and vanilla artisan cupcakes">
+          <div class="card-body">
+            <h3 class="card-title">Artisan Cupcakes (Twin Pack)</h3>
+            <p class="card-text">Delicate sponge cupcakes swirled with strawberry and vanilla buttercream rosettes.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 5,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Artisan Cupcakes Twin Pack', 5000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/444.jpeg" class="card-img" alt="Chocolate doughnuts with ganache and sprinkles">
+          <div class="card-body">
+            <h3 class="card-title">Chocolate Doughnuts</h3>
+            <p class="card-text">Soft, airy doughnuts covered in dark chocolate ganache and crunchy sprinkles.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 4,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Chocolate Doughnuts', 4000)">Order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div id="fastfood" class="section-pad menu-section">
+      <h2 style="margin-bottom: 1.5rem;"> Ugandan Street Bites</h2>
+      <p class="text-muted" style="margin-bottom: 1.5rem;">Easy-to-eat street foods made fresh across Kampala and Nkozi.</p>
+      <div class="flex-grid">
+        <div class="card col-3">
+          <img src="pics/81.jpg" class="card-img" alt="Rolled Ugandan chapati rolex with eggs and vegetables">
+          <div class="card-body">
+            <h3 class="card-title">Ugandan Special Rolex</h3>
+            <p class="card-text">Fresh eggs, cabbage, tomatoes, and sausage rolled inside a flaky pan-fried chapati.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 5,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Ugandan Special Rolex', 5000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/24.jpg" class="card-img" alt="Pair of golden crispy beef samosas">
+          <div class="card-body">
+            <h3 class="card-title">Crispy Beef / Veg Samosa Pair</h3>
+            <p class="card-text">Golden triangular pastries stuffed with spiced minced beef or seasoned vegetables.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 3,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Crispy Samosa Pair', 3000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/Meat-pie.webp" class="card-img" alt="Golden pastry meat pies filled with seasoned beef">
+          <div class="card-body">
+            <h3 class="card-title">Meat Pie</h3>
+            <p class="card-text">Flaky golden pastry filled with seasoned minced beef and vegetables.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 4,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Meat Pie', 4000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/AAA.jpeg" class="card-img" alt="Ugandan kikomando style street pizza with chapati and cheese">
+          <div class="card-body">
+            <h3 class="card-title">Local Style Street Pizza</h3>
+            <p class="card-text">Chopped chapati tossed with fried beans, tender beef strips, onions, and melted cheese.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 7,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Local Style Street Pizza', 7000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/29.jpg" class="card-img" alt="Layered golden street chapatti">
+          <div class="card-body">
+            <h3 class="card-title">Layered Street Chapatti</h3>
+            <p class="card-text">Golden, flaky wheat flatbread grilled on a hot iron pan.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 2,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Layered Street Chapatti', 2000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/22.jpg" class="card-img" alt="Golden Ugandan halfcakes">
+          <div class="card-body">
+            <h3 class="card-title">Ugandan Halfcakes (3 Pcs)</h3>
+            <p class="card-text">Crispy on the outside and soft inside, these triangular flour fritters are a local favorite.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 2,500</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Ugandan Halfcakes (3 Pcs)', 2500)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/20.jpg" class="card-img" alt="Swahili mandazi pastries">
+          <div class="card-body">
+            <h3 class="card-title">Swahili Mandazi (3 Pcs)</h3>
+            <p class="card-text">Fluffy, lightly sweetened cardamom and coconut dough fried fresh.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 2,500</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Swahili Mandazi (3 Pcs)', 2500)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/19.jpg" class="card-img" alt="Crunchy Ugandan daddies snack">
+          <div class="card-body">
+            <h3 class="card-title">Crunchy Daddies Snack</h3>
+            <p class="card-text">Bite-sized fried wheat snacks flavored with milk, sugar, and butter.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 2,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Crunchy Daddies Snack', 2000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/888.jpg" class="card-img" alt="Crispy masala fries">
+          <div class="card-body">
+            <h3 class="card-title">Masala Fries / Chips</h3>
+            <p class="card-text">Crispy fries tossed in spicy tomato masala sauce with bell peppers.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 6,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Masala Fries / Chips', 6000)">Order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+    <div id="meals" class="section-pad menu-section">
+      <h2 style="margin-bottom: 1.5rem;"> Traditional Heritage Meals</h2>
+      <p class="text-muted" style="margin-bottom: 1.5rem;">
+        Our combos pair a traditional staple with savory sauces, fresh kachumbari, and local chili.
+      </p>
+      <div class="flex-grid">
+        <div class="card col-3">
+          <img src="pics/54.jpg" class="card-img" alt="Steamed green banana matooke served with beef stew and groundnut paste">
+          <div class="card-body">
+            <span class="badge">Signature Combo</span>
+            <h3 class="card-title">Matooke Combo (Beef & Gnuts)</h3>
+            <p class="card-text">Steamed green banana matooke served with slow-cooked beef stew, groundnut paste, kachumbari, and chili.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 18,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Matooke Combo', 18000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/8.jpg" class="card-img" alt="Banana-leaf steamed Chicken Luwombo served with posho and local greens">
+          <div class="card-body">
+            <span class="badge">Royal Feast</span>
+            <h3 class="card-title">Posho & Luwombo Special</h3>
+            <p class="card-text">Banana-leaf steamed chicken or beef luwombo paired with firm maize posho, nakati greens, and fresh salad.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 21,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Posho & Luwombo Special', 21000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/11.jpg" class="card-img" alt="Millet dough served with fish or smoked beef and groundnut sauce">
+          <div class="card-body">
+            <span class="badge">Western Heritage</span>
+            <h3 class="card-title">Millet Dough (Kalo) Combo</h3>
+            <p class="card-text">Hot millet bread served with fried fish or smoked beef, groundnut paste, and kachumbari.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 19,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Millet Dough (Kalo) Combo', 19000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/5.jpg" class="card-img" alt="Rice and beans served with chicken or goat meat">
+          <div class="card-body">
+            <span class="badge">Popular Choice</span>
+            <h3 class="card-title">Rice & Beans Combo</h3>
+            <p class="card-text">Steamed rice with red bean stew, fried chicken or goat, coleslaw, and chili.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 16,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Rice & Beans Combo', 16000)">Order</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card col-3">
+          <img src="pics/2.jpg" class="card-img" alt="Cassava and sweet potato served with fish stew and vegetables">
+          <div class="card-body">
+            <span class="badge">Traditional Harvest</span>
+            <h3 class="card-title">Cassava & Sweet Potato Combo</h3>
+            <p class="card-text">Boiled root vegetables served with Lake Victoria fish stew, vegetable sauce, and salad.</p>
+            <div class="card-footer-row">
+              <span class="price-tag">UGX 17,000</span>
+              <button class="btn btn-gold btn-sm" onclick="addToCart('Cassava & Sweet Potato Combo', 17000)">Order</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    
+
+  </main>
+
+  
+  <div class="custom-modal" id="galleryModal" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="lightboxCaption">Dish Preview</h3>
+        <button class="close-modal" onclick="closeLightbox()" aria-label="Close Preview">&times;</button>
+      </div>
+      <img id="lightboxImg" src="" alt="Enlarged food preview" style="border-radius: 8px; margin-bottom: 1rem;">
+      <div class="btn-group">
+        <a href="services.html#custom-order" class="btn btn-gold btn-sm">Request Custom Order</a>
+        <button type="button" class="btn btn-outline btn-sm" onclick="closeLightbox()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  
+  <div class="custom-modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="orderModalTitle">Your Gracious' Kitchen Order</h3>
+        <button class="close-modal" onclick="closeOrderModal()" aria-label="Close Order Cart">&times;</button>
+      </div>
+
+      <form id="menuOrderForm">
+        <div class="form-group full-width" style="margin-bottom: 1rem;">
+          <label for="orderItemsBox" class="form-label">Selected Items:</label>
+          <textarea id="orderItemsBox" class="form-textarea" rows="3" readonly></textarea>
+        </div>
+
+        <div class="form-group full-width" style="margin-bottom: 1rem;">
+          <label for="deliveryArea" class="form-label">Delivery / Pickup Hub:</label>
+          <select id="deliveryArea" class="form-select" onchange="updateOrderSummary()">
+            <option value="pickup">Self Pickup (Free)</option>
+            <option value="nkozi">Nkozi Campus Delivery (+UGX 2,000)</option>
+            <option value="kampala">Kampala City Delivery (+UGX 5,000)</option>
+          </select>
+        </div>
+
+        <p id="discountNotice" class="text-gold" style="font-size: 0.88rem; margin-bottom: 0.75rem;"></p>
+
+        <div class="form-group full-width" style="margin-bottom: 1rem;">
+          <label for="orderTotalBox" class="form-label">Final Total:</label>
+          <input type="text" id="orderTotalBox" class="form-input" readonly>
+        </div>
+
+        <div class="form-group full-width" style="margin-bottom: 1.25rem;">
+          <label for="paymentMethod" class="form-label">Payment Method:</label>
+          <select id="paymentMethod" class="form-select" required>
+            <option value="">Choose payment method...</option>
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="MTN Mobile Money">MTN Mobile Money</option>
+            <option value="Airtel Money">Airtel Money</option>
+          </select>
+        </div>
+
+        <div class="btn-group">
+          <button type="button" class="btn btn-outline btn-sm" onclick="closeOrderModal()">+ Add More Items</button>
+          <button type="submit" class="btn btn-gold btn-sm">Confirm Order</button>
+        </div>
+        <p id="orderConfirmStatus" class="text-gold text-center" style="margin-top: 1rem; font-weight: 600;"></p>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 GRACIOUS' KITCHEN Kampala & Nkozi, Uganda. All Rights Reserved.</p>
+      <p class="student-credit">Developed by KOMUGISA AIDAH GRACIOUS Reg No: 2026-B291-12460</p>
+    </div>
+  </footer>
+
+  <script src="script1.js"></script>
+</body>
+
+</html>
